@@ -1,0 +1,501 @@
+employee_id,date,text_feedback,detected_emotion,stress_level,recommended_task
+EMP125,2025-01-02,Cannot handle this much multitasking.,Stressed,High,Reduce workload
+EMP175,2025-02-09,I am angry about the unclear requirements.,Angry,High,Discuss with manager
+EMP120,2025-02-07,I am angry about the unclear requirements.,Angry,High,Cool down break
+EMP161,2025-01-19,"Had a productive day, feeling satisfied.",Happy,Low,Lead a brainstorming session
+EMP112,2025-02-28,Struggling to find joy in the current task.,Sad,Low,Talk to a peer
+EMP193,2025-01-04,"Routine work, everything is stable.",Neutral,Low,Update documentation
+EMP130,2025-01-09,I feel a bit down due to personal reasons.,Sad,Medium,Talk to a peer
+EMP152,2025-01-25,Frustrated with the lack of support.,Angry,High,Switch to solo task
+EMP164,2025-01-16,The team collaboration is amazing!,Happy,Low,Take up creative tasks
+EMP154,2025-02-04,"Had a productive day, feeling satisfied.",Happy,Low,Mentor a junior
+EMP162,2025-02-10,I feel overwhelmed with the workload.,Stressed,High,Reduce workload
+EMP110,2025-03-02,I am angry about the unclear requirements.,Angry,High,Cool down break
+EMP158,2025-03-01,"Finished my tasks, nothing special to report.",Neutral,Low,Continue routine work
+EMP116,2025-02-13,The team collaboration is amazing!,Happy,Low,Mentor a junior
+EMP122,2025-01-10,The office atmosphere feels gloomy.,Sad,Low,Talk to a peer
+EMP136,2025-03-01,The team collaboration is amazing!,Happy,Low,Mentor a junior
+EMP146,2025-01-25,I am angry about the unclear requirements.,Angry,Medium,Switch to solo task
+EMP120,2025-01-20,I am angry about the unclear requirements.,Angry,Medium,Discuss with manager
+EMP176,2025-01-22,The office atmosphere feels gloomy.,Sad,Low,Listen to music while working
+EMP178,2025-01-10,Attended meetings and cleared emails.,Neutral,Low,Continue routine work
+EMP172,2025-01-03,The pressure is getting to me.,Stressed,Medium,Take a mental health break
+EMP169,2025-02-21,"Need a break, feeling burnt out.",Stressed,High,Reduce workload
+EMP134,2025-02-07,The team collaboration is amazing!,Happy,Low,Mentor a junior
+EMP125,2025-01-21,The pressure is getting to me.,Stressed,High,Take a mental health break
+EMP142,2025-02-05,I am angry about the unclear requirements.,Angry,Medium,Discuss with manager
+EMP186,2025-01-22,"Finished my tasks, nothing special to report.",Neutral,Low,Update documentation
+EMP103,2025-02-10,"I love the work culture here, feeling very motivated.",Happy,Low,Lead a brainstorming session
+EMP152,2025-01-02,"Finished my tasks, nothing special to report.",Neutral,Low,Update documentation
+EMP172,2025-02-03,I am angry about the unclear requirements.,Angry,High,Switch to solo task
+EMP133,2025-02-13,"I love the work culture here, feeling very motivated.",Happy,Low,Mentor a junior
+EMP111,2025-02-09,I feel overwhelmed with the workload.,Stressed,High,Reduce workload
+EMP113,2025-01-29,I feel great about the recent project success.,Happy,Low,Take up creative tasks
+EMP171,2025-01-03,I feel great about the recent project success.,Happy,Low,Mentor a junior
+EMP124,2025-02-08,"Had a productive day, feeling satisfied.",Happy,Low,Take up creative tasks
+EMP125,2025-01-29,The team collaboration is amazing!,Happy,Low,Mentor a junior
+EMP119,2025-02-16,Attended meetings and cleared emails.,Neutral,Low,Clear pending emails
+EMP123,2025-01-12,Not feeling very motivated today.,Sad,Low,Take a short break
+EMP100,2025-01-26,"Routine work, everything is stable.",Neutral,Low,Clear pending emails
+EMP156,2025-01-29,Cannot handle this much multitasking.,Stressed,High,Take a mental health break
+EMP103,2025-01-04,Too many deadlines are piling up!,Stressed,Medium,Prioritize tasks
+EMP182,2025-02-07,I feel great about the recent project success.,Happy,Low,Lead a brainstorming session
+EMP194,2025-01-25,The office atmosphere feels gloomy.,Sad,Low,Talk to a peer
+EMP107,2025-01-31,I feel a bit down due to personal reasons.,Sad,Medium,Talk to a peer
+EMP156,2025-01-26,"Missed a deadline, feeling bad about it.",Sad,Low,Talk to a peer
+EMP196,2025-01-03,Not feeling very motivated today.,Sad,Low,Talk to a peer
+EMP110,2025-02-27,Excited about the upcoming challenges!,Happy,Low,Mentor a junior
+EMP100,2025-01-10,"Missed a deadline, feeling bad about it.",Sad,Low,Talk to a peer
+EMP160,2025-01-21,"Need a break, feeling burnt out.",Stressed,Medium,Prioritize tasks
+EMP166,2025-02-22,"Had a productive day, feeling satisfied.",Happy,Low,Take up creative tasks
+EMP176,2025-02-19,Struggling to find joy in the current task.,Sad,Low,Take a short break
+EMP179,2025-03-01,The pressure is getting to me.,Stressed,Medium,Take a mental health break
+EMP113,2025-01-05,"Had a conflict with a colleague, feeling upset.",Angry,High,Discuss with manager
+EMP110,2025-02-21,Frustrated with the lack of support.,Angry,Medium,Cool down break
+EMP193,2025-01-21,Struggling to find joy in the current task.,Sad,Low,Talk to a peer
+EMP126,2025-02-11,Frustrated with the lack of support.,Angry,High,Switch to solo task
+EMP135,2025-03-02,Frustrated with the lack of support.,Angry,Medium,Switch to solo task
+EMP135,2025-01-15,The pressure is getting to me.,Stressed,Medium,Reduce workload
+EMP139,2025-01-14,I feel overwhelmed with the workload.,Stressed,High,Reduce workload
+EMP126,2025-02-01,The new policy is making things difficult!,Angry,Medium,Cool down break
+EMP113,2025-01-16,"Missed a deadline, feeling bad about it.",Sad,Low,Listen to music while working
+EMP140,2025-02-14,"Finished my tasks, nothing special to report.",Neutral,Low,Update documentation
+EMP169,2025-01-14,Why is the system so slow? It's annoying.,Angry,High,Switch to solo task
+EMP180,2025-02-24,The team collaboration is amazing!,Happy,Low,Take up creative tasks
+EMP145,2025-01-26,"Need a break, feeling burnt out.",Stressed,High,Prioritize tasks
+EMP138,2025-01-25,I feel overwhelmed with the workload.,Stressed,High,Prioritize tasks
+EMP109,2025-01-03,"Missed a deadline, feeling bad about it.",Sad,Low,Listen to music while working
+EMP109,2025-01-20,"Finished my tasks, nothing special to report.",Neutral,Low,Update documentation
+EMP101,2025-01-29,Too many deadlines are piling up!,Stressed,High,Reduce workload
+EMP136,2025-03-01,Excited about the upcoming challenges!,Happy,Low,Take up creative tasks
+EMP123,2025-01-23,"Need a break, feeling burnt out.",Stressed,High,Take a mental health break
+EMP177,2025-02-21,Cannot handle this much multitasking.,Stressed,Medium,Reduce workload
+EMP191,2025-02-12,"Had a productive day, feeling satisfied.",Happy,Low,Mentor a junior
+EMP104,2025-02-18,"Had a productive day, feeling satisfied.",Happy,Low,Lead a brainstorming session
+EMP108,2025-03-01,Excited about the upcoming challenges!,Happy,Low,Lead a brainstorming session
+EMP124,2025-02-21,"Had a productive day, feeling satisfied.",Happy,Low,Lead a brainstorming session
+EMP155,2025-01-17,I feel overwhelmed with the workload.,Stressed,High,Reduce workload
+EMP186,2025-01-06,"Missed a deadline, feeling bad about it.",Sad,Medium,Listen to music while working
+EMP127,2025-02-26,I feel overwhelmed with the workload.,Stressed,High,Take a mental health break
+EMP150,2025-02-03,The office atmosphere feels gloomy.,Sad,Low,Listen to music while working
+EMP160,2025-02-03,"Had a productive day, feeling satisfied.",Happy,Low,Take up creative tasks
+EMP168,2025-02-08,"Finished my tasks, nothing special to report.",Neutral,Low,Clear pending emails
+EMP185,2025-01-06,Not feeling very motivated today.,Sad,Low,Listen to music while working
+EMP134,2025-02-20,Attended meetings and cleared emails.,Neutral,Low,Continue routine work
+EMP149,2025-02-23,Too many deadlines are piling up!,Stressed,Medium,Take a mental health break
+EMP180,2025-02-24,I feel a bit down due to personal reasons.,Sad,Medium,Talk to a peer
+EMP176,2025-02-14,I feel great about the recent project success.,Happy,Low,Mentor a junior
+EMP175,2025-01-06,"Had a productive day, feeling satisfied.",Happy,Low,Take up creative tasks
+EMP137,2025-02-17,"Had a productive day, feeling satisfied.",Happy,Low,Lead a brainstorming session
+EMP188,2025-02-10,I feel overwhelmed with the workload.,Stressed,Medium,Reduce workload
+EMP160,2025-01-16,"Missed a deadline, feeling bad about it.",Sad,Medium,Talk to a peer
+EMP120,2025-02-28,"Need a break, feeling burnt out.",Stressed,High,Prioritize tasks
+EMP183,2025-02-08,"Missed a deadline, feeling bad about it.",Sad,Low,Talk to a peer
+EMP128,2025-03-01,"Had a conflict with a colleague, feeling upset.",Angry,High,Cool down break
+EMP148,2025-01-17,"Routine work, everything is stable.",Neutral,Low,Update documentation
+EMP151,2025-01-31,Not feeling very motivated today.,Sad,Medium,Talk to a peer
+EMP172,2025-01-28,Attended meetings and cleared emails.,Neutral,Low,Update documentation
+EMP151,2025-01-29,"Finished my tasks, nothing special to report.",Neutral,Low,Clear pending emails
+EMP134,2025-01-23,Just a regular day at the office.,Neutral,Low,Clear pending emails
+EMP111,2025-02-25,Too many deadlines are piling up!,Stressed,High,Take a mental health break
+EMP144,2025-02-28,Not feeling very motivated today.,Sad,Low,Take a short break
+EMP191,2025-01-06,Cannot handle this much multitasking.,Stressed,Medium,Take a mental health break
+EMP152,2025-01-27,Frustrated with the lack of support.,Angry,High,Cool down break
+EMP120,2025-02-22,"Missed a deadline, feeling bad about it.",Sad,Low,Take a short break
+EMP123,2025-02-26,"Missed a deadline, feeling bad about it.",Sad,Low,Take a short break
+EMP113,2025-02-28,Attended meetings and cleared emails.,Neutral,Low,Continue routine work
+EMP184,2025-02-20,Cannot handle this much multitasking.,Stressed,High,Prioritize tasks
+EMP175,2025-02-13,"I love the work culture here, feeling very motivated.",Happy,Low,Lead a brainstorming session
+EMP141,2025-01-20,The office atmosphere feels gloomy.,Sad,Low,Talk to a peer
+EMP129,2025-02-24,Cannot handle this much multitasking.,Stressed,High,Prioritize tasks
+EMP199,2025-02-05,I feel overwhelmed with the workload.,Stressed,High,Take a mental health break
+EMP130,2025-01-29,I am angry about the unclear requirements.,Angry,High,Switch to solo task
+EMP142,2025-01-11,I feel great about the recent project success.,Happy,Low,Mentor a junior
+EMP153,2025-02-14,Why is the system so slow? It's annoying.,Angry,High,Switch to solo task
+EMP118,2025-01-18,Struggling to find joy in the current task.,Sad,Low,Take a short break
+EMP110,2025-02-06,Too many deadlines are piling up!,Stressed,Medium,Prioritize tasks
+EMP161,2025-02-03,I feel great about the recent project success.,Happy,Low,Mentor a junior
+EMP136,2025-01-31,"Missed a deadline, feeling bad about it.",Sad,Medium,Listen to music while working
+EMP144,2025-02-06,"Finished my tasks, nothing special to report.",Neutral,Low,Clear pending emails
+EMP128,2025-02-05,Cannot handle this much multitasking.,Stressed,Medium,Prioritize tasks
+EMP177,2025-02-20,I feel a bit down due to personal reasons.,Sad,Medium,Listen to music while working
+EMP103,2025-02-17,Attended meetings and cleared emails.,Neutral,Low,Clear pending emails
+EMP111,2025-02-05,Not feeling very motivated today.,Sad,Medium,Listen to music while working
+EMP116,2025-01-28,I feel a bit down due to personal reasons.,Sad,Medium,Take a short break
+EMP180,2025-01-11,"Need a break, feeling burnt out.",Stressed,High,Take a mental health break
+EMP183,2025-02-19,Why is the system so slow? It's annoying.,Angry,Medium,Discuss with manager
+EMP159,2025-01-12,The work is going as expected.,Neutral,Low,Continue routine work
+EMP176,2025-01-22,Attended meetings and cleared emails.,Neutral,Low,Continue routine work
+EMP187,2025-02-12,The work is going as expected.,Neutral,Low,Continue routine work
+EMP178,2025-02-22,The office atmosphere feels gloomy.,Sad,Low,Take a short break
+EMP120,2025-01-29,Why is the system so slow? It's annoying.,Angry,High,Discuss with manager
+EMP147,2025-02-03,"Need a break, feeling burnt out.",Stressed,Medium,Reduce workload
+EMP189,2025-01-18,"Had a productive day, feeling satisfied.",Happy,Low,Take up creative tasks
+EMP192,2025-01-11,"I love the work culture here, feeling very motivated.",Happy,Low,Lead a brainstorming session
+EMP148,2025-01-27,I feel great about the recent project success.,Happy,Low,Mentor a junior
+EMP163,2025-02-23,Excited about the upcoming challenges!,Happy,Low,Lead a brainstorming session
+EMP165,2025-01-25,Struggling to find joy in the current task.,Sad,Low,Listen to music while working
+EMP112,2025-02-21,Not feeling very motivated today.,Sad,Low,Talk to a peer
+EMP143,2025-01-23,The work is going as expected.,Neutral,Low,Clear pending emails
+EMP157,2025-01-15,"Need a break, feeling burnt out.",Stressed,Medium,Reduce workload
+EMP168,2025-02-19,The pressure is getting to me.,Stressed,High,Take a mental health break
+EMP136,2025-03-02,The pressure is getting to me.,Stressed,High,Take a mental health break
+EMP119,2025-01-25,"Had a productive day, feeling satisfied.",Happy,Low,Take up creative tasks
+EMP195,2025-01-29,The work is going as expected.,Neutral,Low,Update documentation
+EMP185,2025-01-22,"Need a break, feeling burnt out.",Stressed,Medium,Take a mental health break
+EMP191,2025-01-29,I feel great about the recent project success.,Happy,Low,Lead a brainstorming session
+EMP198,2025-02-19,Struggling to find joy in the current task.,Sad,Medium,Talk to a peer
+EMP119,2025-02-23,"Had a conflict with a colleague, feeling upset.",Angry,High,Cool down break
+EMP166,2025-02-10,Just a regular day at the office.,Neutral,Low,Update documentation
+EMP163,2025-02-14,The office atmosphere feels gloomy.,Sad,Low,Take a short break
+EMP176,2025-01-19,Too many deadlines are piling up!,Stressed,High,Take a mental health break
+EMP122,2025-01-01,Excited about the upcoming challenges!,Happy,Low,Mentor a junior
+EMP146,2025-01-15,I feel great about the recent project success.,Happy,Low,Lead a brainstorming session
+EMP142,2025-01-25,Why is the system so slow? It's annoying.,Angry,High,Switch to solo task
+EMP199,2025-01-04,"Need a break, feeling burnt out.",Stressed,Medium,Reduce workload
+EMP109,2025-01-27,Struggling to find joy in the current task.,Sad,Low,Talk to a peer
+EMP116,2025-02-22,"I love the work culture here, feeling very motivated.",Happy,Low,Take up creative tasks
+EMP194,2025-01-11,"Finished my tasks, nothing special to report.",Neutral,Low,Update documentation
+EMP104,2025-02-19,I feel a bit down due to personal reasons.,Sad,Medium,Take a short break
+EMP179,2025-01-10,I feel overwhelmed with the workload.,Stressed,Medium,Take a mental health break
+EMP197,2025-01-21,I feel a bit down due to personal reasons.,Sad,Medium,Talk to a peer
+EMP178,2025-01-17,Excited about the upcoming challenges!,Happy,Low,Lead a brainstorming session
+EMP188,2025-01-14,I am angry about the unclear requirements.,Angry,Medium,Discuss with manager
+EMP125,2025-02-27,"I love the work culture here, feeling very motivated.",Happy,Low,Lead a brainstorming session
+EMP129,2025-02-21,Struggling to find joy in the current task.,Sad,Medium,Listen to music while working
+EMP114,2025-02-22,Cannot handle this much multitasking.,Stressed,High,Take a mental health break
+EMP198,2025-02-06,I feel a bit down due to personal reasons.,Sad,Low,Listen to music while working
+EMP179,2025-02-25,I feel great about the recent project success.,Happy,Low,Take up creative tasks
+EMP117,2025-02-22,"I love the work culture here, feeling very motivated.",Happy,Low,Lead a brainstorming session
+EMP162,2025-02-25,Not feeling very motivated today.,Sad,Low,Listen to music while working
+EMP188,2025-02-10,I feel overwhelmed with the workload.,Stressed,High,Reduce workload
+EMP132,2025-02-24,Cannot handle this much multitasking.,Stressed,Medium,Prioritize tasks
+EMP141,2025-02-20,"Finished my tasks, nothing special to report.",Neutral,Low,Clear pending emails
+EMP126,2025-02-12,Struggling to find joy in the current task.,Sad,Medium,Listen to music while working
+EMP133,2025-03-02,Struggling to find joy in the current task.,Sad,Low,Listen to music while working
+EMP110,2025-01-17,The pressure is getting to me.,Stressed,Medium,Prioritize tasks
+EMP175,2025-01-17,I feel a bit down due to personal reasons.,Sad,Medium,Listen to music while working
+EMP130,2025-02-07,I feel great about the recent project success.,Happy,Low,Take up creative tasks
+EMP180,2025-02-16,The pressure is getting to me.,Stressed,High,Prioritize tasks
+EMP132,2025-02-25,I feel a bit down due to personal reasons.,Sad,Medium,Take a short break
+EMP101,2025-01-04,"Need a break, feeling burnt out.",Stressed,Medium,Prioritize tasks
+EMP103,2025-02-16,The work is going as expected.,Neutral,Low,Update documentation
+EMP150,2025-01-21,Just a regular day at the office.,Neutral,Low,Update documentation
+EMP107,2025-01-05,Not feeling very motivated today.,Sad,Low,Talk to a peer
+EMP147,2025-02-15,Why is the system so slow? It's annoying.,Angry,High,Cool down break
+EMP148,2025-02-03,I am angry about the unclear requirements.,Angry,High,Discuss with manager
+EMP136,2025-01-03,Too many deadlines are piling up!,Stressed,High,Prioritize tasks
+EMP154,2025-02-11,I feel a bit down due to personal reasons.,Sad,Low,Talk to a peer
+EMP105,2025-01-06,The team collaboration is amazing!,Happy,Low,Take up creative tasks
+EMP111,2025-01-23,"I love the work culture here, feeling very motivated.",Happy,Low,Lead a brainstorming session
+EMP107,2025-02-14,I feel a bit down due to personal reasons.,Sad,Medium,Talk to a peer
+EMP104,2025-01-23,Excited about the upcoming challenges!,Happy,Low,Lead a brainstorming session
+EMP142,2025-02-26,The new policy is making things difficult!,Angry,Medium,Cool down break
+EMP135,2025-01-27,"Missed a deadline, feeling bad about it.",Sad,Medium,Listen to music while working
+EMP190,2025-01-12,Excited about the upcoming challenges!,Happy,Low,Take up creative tasks
+EMP102,2025-02-06,Not feeling very motivated today.,Sad,Medium,Listen to music while working
+EMP131,2025-01-28,"Missed a deadline, feeling bad about it.",Sad,Medium,Talk to a peer
+EMP117,2025-01-12,I feel overwhelmed with the workload.,Stressed,High,Take a mental health break
+EMP157,2025-01-23,Not feeling very motivated today.,Sad,Low,Talk to a peer
+EMP155,2025-02-15,Cannot handle this much multitasking.,Stressed,Medium,Take a mental health break
+EMP180,2025-01-10,Frustrated with the lack of support.,Angry,High,Switch to solo task
+EMP113,2025-01-29,I feel overwhelmed with the workload.,Stressed,High,Prioritize tasks
+EMP189,2025-01-25,The work is going as expected.,Neutral,Low,Continue routine work
+EMP126,2025-01-27,"Routine work, everything is stable.",Neutral,Low,Clear pending emails
+EMP191,2025-02-05,"Had a conflict with a colleague, feeling upset.",Angry,High,Discuss with manager
+EMP129,2025-02-20,"Finished my tasks, nothing special to report.",Neutral,Low,Clear pending emails
+EMP154,2025-02-05,I am angry about the unclear requirements.,Angry,Medium,Switch to solo task
+EMP158,2025-02-18,The team collaboration is amazing!,Happy,Low,Take up creative tasks
+EMP108,2025-01-17,"I love the work culture here, feeling very motivated.",Happy,Low,Mentor a junior
+EMP155,2025-02-25,I feel overwhelmed with the workload.,Stressed,Medium,Prioritize tasks
+EMP169,2025-01-23,The work is going as expected.,Neutral,Low,Continue routine work
+EMP129,2025-02-14,"Routine work, everything is stable.",Neutral,Low,Continue routine work
+EMP161,2025-01-04,Cannot handle this much multitasking.,Stressed,Medium,Reduce workload
+EMP142,2025-03-02,"Routine work, everything is stable.",Neutral,Low,Continue routine work
+EMP135,2025-01-08,I feel a bit down due to personal reasons.,Sad,Low,Take a short break
+EMP181,2025-01-15,I feel overwhelmed with the workload.,Stressed,Medium,Prioritize tasks
+EMP138,2025-02-04,"Need a break, feeling burnt out.",Stressed,High,Reduce workload
+EMP148,2025-02-04,"Had a productive day, feeling satisfied.",Happy,Low,Mentor a junior
+EMP192,2025-01-28,Attended meetings and cleared emails.,Neutral,Low,Continue routine work
+EMP157,2025-02-13,"Missed a deadline, feeling bad about it.",Sad,Low,Take a short break
+EMP181,2025-02-02,I feel overwhelmed with the workload.,Stressed,High,Take a mental health break
+EMP106,2025-01-24,I feel great about the recent project success.,Happy,Low,Take up creative tasks
+EMP185,2025-01-18,Why is the system so slow? It's annoying.,Angry,Medium,Switch to solo task
+EMP187,2025-01-15,"Finished my tasks, nothing special to report.",Neutral,Low,Update documentation
+EMP151,2025-02-15,"Routine work, everything is stable.",Neutral,Low,Clear pending emails
+EMP123,2025-01-03,Why is the system so slow? It's annoying.,Angry,High,Switch to solo task
+EMP148,2025-01-14,Attended meetings and cleared emails.,Neutral,Low,Continue routine work
+EMP113,2025-01-24,"Missed a deadline, feeling bad about it.",Sad,Medium,Listen to music while working
+EMP153,2025-02-15,Why is the system so slow? It's annoying.,Angry,Medium,Switch to solo task
+EMP155,2025-02-01,The office atmosphere feels gloomy.,Sad,Medium,Listen to music while working
+EMP169,2025-02-09,Excited about the upcoming challenges!,Happy,Low,Mentor a junior
+EMP155,2025-01-12,"Routine work, everything is stable.",Neutral,Low,Continue routine work
+EMP120,2025-01-04,Attended meetings and cleared emails.,Neutral,Low,Update documentation
+EMP124,2025-01-10,Not feeling very motivated today.,Sad,Low,Talk to a peer
+EMP182,2025-02-26,"Need a break, feeling burnt out.",Stressed,Medium,Reduce workload
+EMP134,2025-03-02,Struggling to find joy in the current task.,Sad,Low,Listen to music while working
+EMP168,2025-01-26,"I love the work culture here, feeling very motivated.",Happy,Low,Lead a brainstorming session
+EMP103,2025-01-29,I feel overwhelmed with the workload.,Stressed,Medium,Prioritize tasks
+EMP114,2025-02-14,"Had a conflict with a colleague, feeling upset.",Angry,Medium,Discuss with manager
+EMP155,2025-02-13,Too many deadlines are piling up!,Stressed,High,Prioritize tasks
+EMP107,2025-03-02,The team collaboration is amazing!,Happy,Low,Mentor a junior
+EMP126,2025-01-02,Struggling to find joy in the current task.,Sad,Medium,Listen to music while working
+EMP104,2025-01-25,Not feeling very motivated today.,Sad,Low,Take a short break
+EMP173,2025-01-18,The team collaboration is amazing!,Happy,Low,Lead a brainstorming session
+EMP173,2025-02-08,"Need a break, feeling burnt out.",Stressed,High,Take a mental health break
+EMP113,2025-01-25,Why is the system so slow? It's annoying.,Angry,Medium,Discuss with manager
+EMP150,2025-02-19,"Missed a deadline, feeling bad about it.",Sad,Medium,Listen to music while working
+EMP103,2025-02-05,Why is the system so slow? It's annoying.,Angry,High,Cool down break
+EMP175,2025-01-19,The new policy is making things difficult!,Angry,High,Switch to solo task
+EMP124,2025-01-28,Struggling to find joy in the current task.,Sad,Low,Take a short break
+EMP139,2025-01-19,I feel a bit down due to personal reasons.,Sad,Medium,Listen to music while working
+EMP113,2025-01-14,The office atmosphere feels gloomy.,Sad,Medium,Talk to a peer
+EMP189,2025-02-15,Attended meetings and cleared emails.,Neutral,Low,Update documentation
+EMP182,2025-01-02,"Routine work, everything is stable.",Neutral,Low,Clear pending emails
+EMP173,2025-03-01,Frustrated with the lack of support.,Angry,Medium,Switch to solo task
+EMP148,2025-02-17,Just a regular day at the office.,Neutral,Low,Continue routine work
+EMP130,2025-02-07,"I love the work culture here, feeling very motivated.",Happy,Low,Mentor a junior
+EMP152,2025-02-19,"Missed a deadline, feeling bad about it.",Sad,Medium,Take a short break
+EMP173,2025-01-20,Frustrated with the lack of support.,Angry,High,Discuss with manager
+EMP194,2025-02-15,Struggling to find joy in the current task.,Sad,Medium,Listen to music while working
+EMP117,2025-01-28,I feel a bit down due to personal reasons.,Sad,Medium,Talk to a peer
+EMP143,2025-01-04,"Need a break, feeling burnt out.",Stressed,Medium,Prioritize tasks
+EMP121,2025-02-19,"Missed a deadline, feeling bad about it.",Sad,Medium,Talk to a peer
+EMP145,2025-02-17,Excited about the upcoming challenges!,Happy,Low,Take up creative tasks
+EMP197,2025-03-01,"I love the work culture here, feeling very motivated.",Happy,Low,Take up creative tasks
+EMP103,2025-01-03,"Had a productive day, feeling satisfied.",Happy,Low,Take up creative tasks
+EMP138,2025-01-13,Just a regular day at the office.,Neutral,Low,Clear pending emails
+EMP165,2025-01-06,"Need a break, feeling burnt out.",Stressed,High,Take a mental health break
+EMP128,2025-01-15,Excited about the upcoming challenges!,Happy,Low,Lead a brainstorming session
+EMP189,2025-02-22,"Had a conflict with a colleague, feeling upset.",Angry,Medium,Cool down break
+EMP157,2025-01-02,The work is going as expected.,Neutral,Low,Continue routine work
+EMP111,2025-01-23,Frustrated with the lack of support.,Angry,High,Switch to solo task
+EMP186,2025-01-31,Too many deadlines are piling up!,Stressed,High,Take a mental health break
+EMP114,2025-02-10,"Had a productive day, feeling satisfied.",Happy,Low,Take up creative tasks
+EMP167,2025-02-15,I feel great about the recent project success.,Happy,Low,Take up creative tasks
+EMP114,2025-02-27,The office atmosphere feels gloomy.,Sad,Medium,Talk to a peer
+EMP110,2025-01-23,Too many deadlines are piling up!,Stressed,High,Prioritize tasks
+EMP168,2025-01-05,Why is the system so slow? It's annoying.,Angry,Medium,Switch to solo task
+EMP158,2025-01-01,Attended meetings and cleared emails.,Neutral,Low,Clear pending emails
+EMP123,2025-01-01,Just a regular day at the office.,Neutral,Low,Update documentation
+EMP106,2025-02-19,The new policy is making things difficult!,Angry,High,Switch to solo task
+EMP190,2025-01-08,Cannot handle this much multitasking.,Stressed,Medium,Take a mental health break
+EMP154,2025-02-08,"Need a break, feeling burnt out.",Stressed,High,Reduce workload
+EMP132,2025-01-08,The office atmosphere feels gloomy.,Sad,Medium,Listen to music while working
+EMP167,2025-01-13,Just a regular day at the office.,Neutral,Low,Clear pending emails
+EMP151,2025-03-01,Too many deadlines are piling up!,Stressed,Medium,Reduce workload
+EMP181,2025-02-10,Attended meetings and cleared emails.,Neutral,Low,Clear pending emails
+EMP129,2025-01-17,Cannot handle this much multitasking.,Stressed,Medium,Take a mental health break
+EMP154,2025-02-10,I feel a bit down due to personal reasons.,Sad,Medium,Talk to a peer
+EMP144,2025-01-06,I feel a bit down due to personal reasons.,Sad,Low,Take a short break
+EMP183,2025-02-06,Just a regular day at the office.,Neutral,Low,Clear pending emails
+EMP150,2025-01-18,Cannot handle this much multitasking.,Stressed,Medium,Take a mental health break
+EMP111,2025-01-26,"Routine work, everything is stable.",Neutral,Low,Clear pending emails
+EMP144,2025-01-07,"Routine work, everything is stable.",Neutral,Low,Update documentation
+EMP124,2025-02-05,Not feeling very motivated today.,Sad,Low,Listen to music while working
+EMP180,2025-01-11,Too many deadlines are piling up!,Stressed,Medium,Prioritize tasks
+EMP159,2025-03-01,"I love the work culture here, feeling very motivated.",Happy,Low,Lead a brainstorming session
+EMP139,2025-02-21,The pressure is getting to me.,Stressed,High,Prioritize tasks
+EMP121,2025-02-03,Attended meetings and cleared emails.,Neutral,Low,Continue routine work
+EMP120,2025-01-11,I am angry about the unclear requirements.,Angry,Medium,Switch to solo task
+EMP186,2025-01-30,Attended meetings and cleared emails.,Neutral,Low,Continue routine work
+EMP192,2025-02-09,Cannot handle this much multitasking.,Stressed,Medium,Take a mental health break
+EMP112,2025-02-10,Frustrated with the lack of support.,Angry,High,Discuss with manager
+EMP123,2025-02-25,"Missed a deadline, feeling bad about it.",Sad,Low,Listen to music while working
+EMP177,2025-01-02,The team collaboration is amazing!,Happy,Low,Take up creative tasks
+EMP160,2025-02-13,Just a regular day at the office.,Neutral,Low,Continue routine work
+EMP105,2025-01-14,Why is the system so slow? It's annoying.,Angry,High,Switch to solo task
+EMP148,2025-02-07,The office atmosphere feels gloomy.,Sad,Low,Talk to a peer
+EMP105,2025-02-09,Why is the system so slow? It's annoying.,Angry,Medium,Discuss with manager
+EMP162,2025-01-30,I feel overwhelmed with the workload.,Stressed,High,Reduce workload
+EMP183,2025-01-07,The new policy is making things difficult!,Angry,High,Cool down break
+EMP146,2025-01-12,"Need a break, feeling burnt out.",Stressed,High,Prioritize tasks
+EMP133,2025-01-05,The team collaboration is amazing!,Happy,Low,Lead a brainstorming session
+EMP126,2025-01-09,I feel overwhelmed with the workload.,Stressed,Medium,Reduce workload
+EMP105,2025-02-22,I feel overwhelmed with the workload.,Stressed,Medium,Prioritize tasks
+EMP103,2025-02-18,Cannot handle this much multitasking.,Stressed,High,Prioritize tasks
+EMP167,2025-02-11,"Had a productive day, feeling satisfied.",Happy,Low,Lead a brainstorming session
+EMP191,2025-01-15,The pressure is getting to me.,Stressed,Medium,Prioritize tasks
+EMP106,2025-01-30,"Missed a deadline, feeling bad about it.",Sad,Low,Listen to music while working
+EMP171,2025-01-29,"Routine work, everything is stable.",Neutral,Low,Clear pending emails
+EMP175,2025-01-31,"Routine work, everything is stable.",Neutral,Low,Clear pending emails
+EMP147,2025-01-17,"Need a break, feeling burnt out.",Stressed,Medium,Prioritize tasks
+EMP117,2025-01-22,The new policy is making things difficult!,Angry,High,Switch to solo task
+EMP118,2025-03-02,The team collaboration is amazing!,Happy,Low,Mentor a junior
+EMP182,2025-01-23,I feel overwhelmed with the workload.,Stressed,High,Prioritize tasks
+EMP189,2025-01-09,I feel great about the recent project success.,Happy,Low,Take up creative tasks
+EMP109,2025-01-13,Attended meetings and cleared emails.,Neutral,Low,Continue routine work
+EMP153,2025-02-27,The work is going as expected.,Neutral,Low,Update documentation
+EMP111,2025-01-27,The pressure is getting to me.,Stressed,Medium,Take a mental health break
+EMP113,2025-02-28,The team collaboration is amazing!,Happy,Low,Take up creative tasks
+EMP189,2025-02-13,"Need a break, feeling burnt out.",Stressed,High,Prioritize tasks
+EMP121,2025-02-12,The office atmosphere feels gloomy.,Sad,Medium,Listen to music while working
+EMP141,2025-02-01,"Routine work, everything is stable.",Neutral,Low,Clear pending emails
+EMP159,2025-01-04,"Had a productive day, feeling satisfied.",Happy,Low,Take up creative tasks
+EMP125,2025-01-28,Not feeling very motivated today.,Sad,Low,Listen to music while working
+EMP120,2025-01-11,The work is going as expected.,Neutral,Low,Update documentation
+EMP114,2025-02-17,The office atmosphere feels gloomy.,Sad,Medium,Talk to a peer
+EMP183,2025-02-08,"I love the work culture here, feeling very motivated.",Happy,Low,Mentor a junior
+EMP164,2025-01-03,Why is the system so slow? It's annoying.,Angry,High,Cool down break
+EMP153,2025-01-22,The pressure is getting to me.,Stressed,High,Reduce workload
+EMP190,2025-01-23,"Had a conflict with a colleague, feeling upset.",Angry,High,Discuss with manager
+EMP116,2025-01-07,Struggling to find joy in the current task.,Sad,Low,Listen to music while working
+EMP130,2025-01-30,I feel overwhelmed with the workload.,Stressed,Medium,Take a mental health break
+EMP106,2025-02-04,The work is going as expected.,Neutral,Low,Clear pending emails
+EMP166,2025-02-13,Struggling to find joy in the current task.,Sad,Medium,Take a short break
+EMP141,2025-02-22,"Missed a deadline, feeling bad about it.",Sad,Low,Take a short break
+EMP124,2025-02-08,"Had a conflict with a colleague, feeling upset.",Angry,High,Cool down break
+EMP109,2025-02-18,The office atmosphere feels gloomy.,Sad,Low,Take a short break
+EMP105,2025-01-01,Cannot handle this much multitasking.,Stressed,High,Take a mental health break
+EMP146,2025-01-10,Attended meetings and cleared emails.,Neutral,Low,Continue routine work
+EMP199,2025-01-17,"Missed a deadline, feeling bad about it.",Sad,Low,Talk to a peer
+EMP111,2025-02-21,Just a regular day at the office.,Neutral,Low,Continue routine work
+EMP108,2025-02-18,Too many deadlines are piling up!,Stressed,Medium,Reduce workload
+EMP181,2025-01-05,"Had a conflict with a colleague, feeling upset.",Angry,High,Cool down break
+EMP160,2025-02-01,Struggling to find joy in the current task.,Sad,Low,Listen to music while working
+EMP129,2025-03-01,The new policy is making things difficult!,Angry,High,Discuss with manager
+EMP106,2025-01-30,"Had a productive day, feeling satisfied.",Happy,Low,Mentor a junior
+EMP127,2025-01-22,I feel great about the recent project success.,Happy,Low,Take up creative tasks
+EMP155,2025-01-04,The new policy is making things difficult!,Angry,High,Discuss with manager
+EMP179,2025-01-15,The team collaboration is amazing!,Happy,Low,Lead a brainstorming session
+EMP179,2025-01-27,"Need a break, feeling burnt out.",Stressed,Medium,Prioritize tasks
+EMP158,2025-02-23,"Finished my tasks, nothing special to report.",Neutral,Low,Update documentation
+EMP182,2025-01-21,"Had a productive day, feeling satisfied.",Happy,Low,Lead a brainstorming session
+EMP151,2025-01-19,Just a regular day at the office.,Neutral,Low,Clear pending emails
+EMP140,2025-01-09,Excited about the upcoming challenges!,Happy,Low,Lead a brainstorming session
+EMP188,2025-01-07,"Need a break, feeling burnt out.",Stressed,Medium,Take a mental health break
+EMP106,2025-03-01,Too many deadlines are piling up!,Stressed,Medium,Reduce workload
+EMP161,2025-01-03,"I love the work culture here, feeling very motivated.",Happy,Low,Mentor a junior
+EMP161,2025-01-01,"Need a break, feeling burnt out.",Stressed,Medium,Reduce workload
+EMP198,2025-02-13,Too many deadlines are piling up!,Stressed,Medium,Reduce workload
+EMP166,2025-02-28,The office atmosphere feels gloomy.,Sad,Medium,Listen to music while working
+EMP170,2025-02-28,Cannot handle this much multitasking.,Stressed,High,Reduce workload
+EMP102,2025-02-06,Excited about the upcoming challenges!,Happy,Low,Take up creative tasks
+EMP146,2025-02-11,Too many deadlines are piling up!,Stressed,Medium,Reduce workload
+EMP136,2025-01-17,"Missed a deadline, feeling bad about it.",Sad,Medium,Take a short break
+EMP171,2025-02-05,The team collaboration is amazing!,Happy,Low,Lead a brainstorming session
+EMP184,2025-02-20,Not feeling very motivated today.,Sad,Medium,Listen to music while working
+EMP136,2025-01-27,Why is the system so slow? It's annoying.,Angry,High,Cool down break
+EMP179,2025-01-02,Too many deadlines are piling up!,Stressed,Medium,Take a mental health break
+EMP148,2025-02-20,I feel a bit down due to personal reasons.,Sad,Low,Talk to a peer
+EMP134,2025-02-09,Just a regular day at the office.,Neutral,Low,Clear pending emails
+EMP109,2025-01-10,I feel overwhelmed with the workload.,Stressed,High,Reduce workload
+EMP167,2025-02-03,The office atmosphere feels gloomy.,Sad,Medium,Listen to music while working
+EMP134,2025-02-14,"Routine work, everything is stable.",Neutral,Low,Update documentation
+EMP154,2025-01-12,I feel overwhelmed with the workload.,Stressed,Medium,Prioritize tasks
+EMP141,2025-02-16,I feel overwhelmed with the workload.,Stressed,High,Take a mental health break
+EMP191,2025-02-09,The new policy is making things difficult!,Angry,High,Discuss with manager
+EMP136,2025-01-19,"Missed a deadline, feeling bad about it.",Sad,Medium,Listen to music while working
+EMP124,2025-01-23,Struggling to find joy in the current task.,Sad,Medium,Talk to a peer
+EMP131,2025-02-08,The office atmosphere feels gloomy.,Sad,Low,Listen to music while working
+EMP172,2025-01-16,"Routine work, everything is stable.",Neutral,Low,Clear pending emails
+EMP172,2025-01-01,"Need a break, feeling burnt out.",Stressed,High,Reduce workload
+EMP176,2025-02-02,I feel overwhelmed with the workload.,Stressed,High,Prioritize tasks
+EMP122,2025-01-06,The new policy is making things difficult!,Angry,Medium,Cool down break
+EMP197,2025-01-22,The work is going as expected.,Neutral,Low,Clear pending emails
+EMP185,2025-01-02,I feel great about the recent project success.,Happy,Low,Lead a brainstorming session
+EMP172,2025-01-29,"Had a conflict with a colleague, feeling upset.",Angry,High,Discuss with manager
+EMP113,2025-01-05,The pressure is getting to me.,Stressed,High,Prioritize tasks
+EMP172,2025-01-07,The office atmosphere feels gloomy.,Sad,Medium,Take a short break
+EMP102,2025-01-24,The team collaboration is amazing!,Happy,Low,Take up creative tasks
+EMP194,2025-01-25,Excited about the upcoming challenges!,Happy,Low,Take up creative tasks
+EMP188,2025-01-22,Too many deadlines are piling up!,Stressed,High,Reduce workload
+EMP110,2025-02-05,Frustrated with the lack of support.,Angry,High,Switch to solo task
+EMP107,2025-01-17,The team collaboration is amazing!,Happy,Low,Mentor a junior
+EMP137,2025-01-07,Excited about the upcoming challenges!,Happy,Low,Lead a brainstorming session
+EMP178,2025-02-25,I feel a bit down due to personal reasons.,Sad,Low,Listen to music while working
+EMP175,2025-01-31,Excited about the upcoming challenges!,Happy,Low,Take up creative tasks
+EMP155,2025-01-29,The new policy is making things difficult!,Angry,High,Switch to solo task
+EMP195,2025-02-24,Not feeling very motivated today.,Sad,Low,Talk to a peer
+EMP133,2025-01-03,The team collaboration is amazing!,Happy,Low,Lead a brainstorming session
+EMP169,2025-02-20,"Had a productive day, feeling satisfied.",Happy,Low,Lead a brainstorming session
+EMP189,2025-02-02,Just a regular day at the office.,Neutral,Low,Continue routine work
+EMP160,2025-02-15,The work is going as expected.,Neutral,Low,Update documentation
+EMP176,2025-03-01,"Missed a deadline, feeling bad about it.",Sad,Medium,Take a short break
+EMP111,2025-02-09,Excited about the upcoming challenges!,Happy,Low,Take up creative tasks
+EMP133,2025-01-29,Struggling to find joy in the current task.,Sad,Low,Listen to music while working
+EMP129,2025-02-03,Why is the system so slow? It's annoying.,Angry,Medium,Discuss with manager
+EMP139,2025-01-19,"Had a conflict with a colleague, feeling upset.",Angry,Medium,Switch to solo task
+EMP186,2025-02-17,Struggling to find joy in the current task.,Sad,Medium,Take a short break
+EMP126,2025-01-06,I feel overwhelmed with the workload.,Stressed,High,Reduce workload
+EMP163,2025-01-17,I feel overwhelmed with the workload.,Stressed,High,Prioritize tasks
+EMP172,2025-01-29,"Routine work, everything is stable.",Neutral,Low,Update documentation
+EMP179,2025-02-24,Struggling to find joy in the current task.,Sad,Medium,Listen to music while working
+EMP193,2025-02-24,The office atmosphere feels gloomy.,Sad,Medium,Listen to music while working
+EMP108,2025-02-18,"Had a conflict with a colleague, feeling upset.",Angry,Medium,Discuss with manager
+EMP197,2025-02-19,"Had a conflict with a colleague, feeling upset.",Angry,Medium,Discuss with manager
+EMP131,2025-02-13,Why is the system so slow? It's annoying.,Angry,High,Cool down break
+EMP110,2025-02-28,"Routine work, everything is stable.",Neutral,Low,Update documentation
+EMP142,2025-02-13,"Routine work, everything is stable.",Neutral,Low,Clear pending emails
+EMP184,2025-02-07,I am angry about the unclear requirements.,Angry,Medium,Discuss with manager
+EMP179,2025-02-08,The team collaboration is amazing!,Happy,Low,Mentor a junior
+EMP106,2025-02-16,Cannot handle this much multitasking.,Stressed,High,Take a mental health break
+EMP127,2025-02-20,Why is the system so slow? It's annoying.,Angry,High,Switch to solo task
+EMP130,2025-01-12,The office atmosphere feels gloomy.,Sad,Low,Talk to a peer
+EMP144,2025-01-12,Why is the system so slow? It's annoying.,Angry,High,Cool down break
+EMP116,2025-01-16,Cannot handle this much multitasking.,Stressed,Medium,Take a mental health break
+EMP120,2025-02-10,I am angry about the unclear requirements.,Angry,Medium,Switch to solo task
+EMP180,2025-02-03,"Need a break, feeling burnt out.",Stressed,Medium,Prioritize tasks
+EMP132,2025-02-16,Cannot handle this much multitasking.,Stressed,High,Prioritize tasks
+EMP197,2025-02-28,Frustrated with the lack of support.,Angry,Medium,Switch to solo task
+EMP137,2025-01-19,Not feeling very motivated today.,Sad,Low,Take a short break
+EMP107,2025-02-17,"Finished my tasks, nothing special to report.",Neutral,Low,Update documentation
+EMP102,2025-01-12,The work is going as expected.,Neutral,Low,Continue routine work
+EMP154,2025-01-13,Why is the system so slow? It's annoying.,Angry,Medium,Cool down break
+EMP112,2025-01-12,Attended meetings and cleared emails.,Neutral,Low,Clear pending emails
+EMP177,2025-02-15,"I love the work culture here, feeling very motivated.",Happy,Low,Mentor a junior
+EMP174,2025-02-27,I feel a bit down due to personal reasons.,Sad,Low,Listen to music while working
+EMP106,2025-01-08,The work is going as expected.,Neutral,Low,Clear pending emails
+EMP130,2025-01-18,Frustrated with the lack of support.,Angry,High,Discuss with manager
+EMP107,2025-01-06,"Had a conflict with a colleague, feeling upset.",Angry,High,Cool down break
+EMP122,2025-01-01,I feel great about the recent project success.,Happy,Low,Lead a brainstorming session
+EMP104,2025-02-09,"Had a productive day, feeling satisfied.",Happy,Low,Take up creative tasks
+EMP170,2025-01-12,Frustrated with the lack of support.,Angry,Medium,Switch to solo task
+EMP142,2025-02-23,Too many deadlines are piling up!,Stressed,Medium,Prioritize tasks
+EMP116,2025-01-15,Frustrated with the lack of support.,Angry,High,Cool down break
+EMP148,2025-01-01,Just a regular day at the office.,Neutral,Low,Update documentation
+EMP111,2025-02-10,Too many deadlines are piling up!,Stressed,High,Prioritize tasks
+EMP133,2025-02-13,The pressure is getting to me.,Stressed,Medium,Take a mental health break
+EMP108,2025-03-02,The team collaboration is amazing!,Happy,Low,Lead a brainstorming session
+EMP177,2025-02-09,The work is going as expected.,Neutral,Low,Continue routine work
+EMP138,2025-02-06,The pressure is getting to me.,Stressed,Medium,Reduce workload
+EMP155,2025-01-29,Excited about the upcoming challenges!,Happy,Low,Take up creative tasks
+EMP198,2025-02-11,Too many deadlines are piling up!,Stressed,Medium,Take a mental health break
+EMP144,2025-02-02,Struggling to find joy in the current task.,Sad,Low,Listen to music while working
+EMP125,2025-01-21,I am angry about the unclear requirements.,Angry,High,Cool down break
+EMP119,2025-02-04,I feel overwhelmed with the workload.,Stressed,Medium,Prioritize tasks
+EMP167,2025-01-16,I feel overwhelmed with the workload.,Stressed,Medium,Take a mental health break
+EMP117,2025-01-15,"Need a break, feeling burnt out.",Stressed,Medium,Prioritize tasks
+EMP171,2025-02-05,Cannot handle this much multitasking.,Stressed,High,Take a mental health break
+EMP179,2025-01-20,I feel overwhelmed with the workload.,Stressed,Medium,Reduce workload
+EMP116,2025-01-06,"Need a break, feeling burnt out.",Stressed,Medium,Reduce workload
+EMP144,2025-02-10,Why is the system so slow? It's annoying.,Angry,High,Discuss with manager
+EMP124,2025-03-02,I feel overwhelmed with the workload.,Stressed,Medium,Reduce workload
+EMP121,2025-01-02,Too many deadlines are piling up!,Stressed,Medium,Reduce workload
+EMP181,2025-01-26,Frustrated with the lack of support.,Angry,Medium,Cool down break
+EMP117,2025-01-28,Excited about the upcoming challenges!,Happy,Low,Take up creative tasks
+EMP104,2025-02-22,Just a regular day at the office.,Neutral,Low,Update documentation
+EMP100,2025-01-07,"Routine work, everything is stable.",Neutral,Low,Continue routine work
+EMP178,2025-01-02,I feel overwhelmed with the workload.,Stressed,Medium,Reduce workload
+EMP197,2025-01-23,"Had a conflict with a colleague, feeling upset.",Angry,High,Switch to solo task
+EMP144,2025-01-11,"Finished my tasks, nothing special to report.",Neutral,Low,Update documentation
+EMP134,2025-02-01,The new policy is making things difficult!,Angry,High,Cool down break
+EMP102,2025-01-29,"Routine work, everything is stable.",Neutral,Low,Continue routine work
+EMP185,2025-02-26,The new policy is making things difficult!,Angry,High,Cool down break
+EMP171,2025-02-25,Just a regular day at the office.,Neutral,Low,Update documentation
+EMP190,2025-02-26,Cannot handle this much multitasking.,Stressed,Medium,Prioritize tasks
+EMP160,2025-01-24,The new policy is making things difficult!,Angry,Medium,Switch to solo task
+EMP155,2025-02-04,The new policy is making things difficult!,Angry,High,Switch to solo task
+EMP154,2025-01-22,Attended meetings and cleared emails.,Neutral,Low,Update documentation
+EMP123,2025-01-24,Why is the system so slow? It's annoying.,Angry,Medium,Discuss with manager
+EMP161,2025-02-19,Just a regular day at the office.,Neutral,Low,Clear pending emails
+EMP165,2025-02-23,Cannot handle this much multitasking.,Stressed,Medium,Prioritize tasks
+EMP171,2025-01-24,The work is going as expected.,Neutral,Low,Continue routine work
+EMP147,2025-02-18,The work is going as expected.,Neutral,Low,Clear pending emails
+EMP101,2025-02-15,Cannot handle this much multitasking.,Stressed,Medium,Take a mental health break
+EMP102,2025-02-20,Excited about the upcoming challenges!,Happy,Low,Mentor a junior
+EMP194,2025-01-04,I feel a bit down due to personal reasons.,Sad,Low,Take a short break
+EMP134,2025-02-02,Frustrated with the lack of support.,Angry,High,Discuss with manager
+EMP135,2025-01-06,I feel overwhelmed with the workload.,Stressed,Medium,Take a mental health break
+EMP128,2025-01-01,The office atmosphere feels gloomy.,Sad,Medium,Listen to music while working
+EMP109,2025-01-29,The pressure is getting to me.,Stressed,High,Take a mental health break
